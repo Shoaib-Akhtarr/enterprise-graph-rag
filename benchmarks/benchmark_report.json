@@ -10,7 +10,7 @@
       "nodes_reached": 29,
       "edges_traversed": 71,
       "cited_filings": 13,
-      "latency_ms": 0.227
+      "latency_ms": 6.133
     },
     {
       "seed": "Synopsys Inc.",
@@ -18,7 +18,7 @@
       "nodes_reached": 32,
       "edges_traversed": 88,
       "cited_filings": 15,
-      "latency_ms": 0.166
+      "latency_ms": 2.184
     },
     {
       "seed": "Constellation Energy",
@@ -26,7 +26,7 @@
       "nodes_reached": 18,
       "edges_traversed": 34,
       "cited_filings": 10,
-      "latency_ms": 0.07
+      "latency_ms": 1.922
     },
     {
       "seed": "ASML Holding N.V.",
@@ -34,12 +34,12 @@
       "nodes_reached": 32,
       "edges_traversed": 103,
       "cited_filings": 15,
-      "latency_ms": 0.129
+      "latency_ms": 2.024
     }
   ],
   "global_search": {
     "communities_analyzed": 5,
-    "latency_ms": 0.082
+    "latency_ms": 0.087
   },
   "transe_link_prediction": {
     "mrr": 0.8315,
