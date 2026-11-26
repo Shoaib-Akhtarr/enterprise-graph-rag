@@ -1,0 +1,37 @@
+{
+  "model": "PyTorch TransE Knowledge Graph Embedding (dim=32)",
+  "num_entities": 32,
+  "num_relations": 22,
+  "num_triples": 55,
+  "epochs": 200,
+  "loss_history": [
+    {
+      "epoch": 1,
+      "loss": 0.9758
+    },
+    {
+      "epoch": 40,
+      "loss": 0.0957
+    },
+    {
+      "epoch": 80,
+      "loss": 0.1289
+    },
+    {
+      "epoch": 120,
+      "loss": 0.1576
+    },
+    {
+      "epoch": 160,
+      "loss": 0.1219
+    },
+    {
+      "epoch": 200,
+      "loss": 0.0311
+    }
+  ],
+  "link_prediction_mrr": 0.8315,
+  "hits_at_1": 0.7273,
+  "hits_at_3": 0.9273,
+  "artifact_path": "artifacts/kge_transe.pt"
+}
