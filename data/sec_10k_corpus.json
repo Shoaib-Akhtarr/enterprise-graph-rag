@@ -1,0 +1,493 @@
+{
+  "corpus_name": "SEC EDGAR 10-K Corporate Hierarchy & Supply Chain Filings",
+  "filings": [
+    {
+      "filing_id": "10K-NVDA-2025",
+      "company": "NVIDIA Corporation",
+      "section": "Item 1A - Risk Factors & Supply Chain",
+      "text": "NVIDIA Corporation relies primarily on Taiwan Semiconductor Manufacturing Company (TSMC) for wafer fabrication and CoWoS advanced packaging of its Blackwell B200 and Hopper H200 GPUs. NVIDIA supplies high-density GPU clusters directly to Microsoft Azure, Amazon Web Services (AWS), and Meta Platforms. Additionally, NVIDIA holds a strategic minority equity stake in CoreWeave, a specialized GPU cloud provider that secures debt financing backed by NVIDIA H100/B200 hardware."
+    },
+    {
+      "filing_id": "10K-MSFT-2025",
+      "company": "Microsoft Corporation",
+      "section": "Item 7 - MD&A & Strategic Investments",
+      "text": "Microsoft Corporation operates Microsoft Azure, which sources over 75% of its AI training accelerators from NVIDIA Corporation and custom Maia silicon fabricated by TSMC. Microsoft holds a 49% economic profit-sharing interest in OpenAI Global LLC and serves as OpenAI's exclusive cloud infrastructure provider. To diversify power generation for its US-East data centers, Microsoft signed a 20-year power purchase agreement (PPA) with Constellation Energy."
+    },
+    {
+      "filing_id": "10K-AAPL-2025",
+      "company": "Apple Inc.",
+      "section": "Item 1 - Business & Manufacturing",
+      "text": "Apple Inc. designs proprietary M-series and A-series Apple Silicon fabricated exclusively on 3nm and 2nm nodes by TSMC in Taiwan and Arizona. Apple owns subsidiary Beats Electronics and acquired DarwinAI to bolster on-device neural compression. Apple partnered with OpenAI Global LLC to integrate ChatGPT capabilities into Apple Intelligence across iOS and macOS."
+    },
+    {
+      "filing_id": "10K-TSLA-2025",
+      "company": "Tesla Inc.",
+      "section": "Item 1A - Dojo & Autonomous Compute",
+      "text": "Tesla Inc. deploys dual compute architectures for Full Self-Driving (FSD v13): large-scale NVIDIA H100/B200 GPU clusters alongside custom Dojo D1 training tiles fabricated by TSMC. Tesla Energy operates Megapack utility-scale battery storage facilities that stabilize grid loads for hyperscale data centers, including facilities operated by xAI."
+    },
+    {
+      "filing_id": "10K-TSMC-2025",
+      "company": "TSMC",
+      "section": "Item 3 - Equipment & Lithography Dependencies",
+      "text": "TSMC depends exclusively on ASML Holding N.V. (Netherlands) for Extreme Ultraviolet (EUV) lithography systems required for all sub-5nm semiconductor nodes. ASML sources precision optical mirrors from Carl Zeiss SMT in Germany. Any export control restriction on ASML or Zeiss disrupts TSMC's 3nm/2nm capacity, directly impacting NVIDIA, Apple, Microsoft, and Tesla."
+    },
+    {
+      "filing_id": "10K-ASML-2025",
+      "company": "ASML Holding N.V.",
+      "section": "Item 3 - EUV & High-NA Lithography",
+      "text": "ASML Holding N.V. holds a 100% global monopoly on Extreme Ultraviolet (EUV) and High-NA EUV lithography tools shipped to TSMC, Intel Foundry, and Samsung Electronics. ASML relies on Carl Zeiss SMT for multi-layer Bragg mirrors and Cymer (owned by ASML) for LPP laser light sources."
+    },
+    {
+      "filing_id": "10K-AMZN-2025",
+      "company": "Amazon.com Inc.",
+      "section": "Item 1 - AWS & Custom Silicon",
+      "text": "Amazon Web Services (AWS) procures NVIDIA Blackwell GPUs while scaling custom Trainium2 and Graviton4 silicon fabricated by TSMC. Amazon invested $8 billion in Anthropic PBC and signed nuclear power agreements with Talen Energy for its Pennsylvania data centers."
+    },
+    {
+      "filing_id": "10K-GOOGL-2025",
+      "company": "Alphabet Inc.",
+      "section": "Item 7 - Google Cloud & TPU Infrastructure",
+      "text": "Alphabet Inc. designs Tensor Processing Units (TPU v6 Trillium) in partnership with Broadcom Inc. and fabricates them at TSMC. Google Cloud is a primary compute provider for Anthropic PBC and signed SMR nuclear agreements with Kairos Power."
+    },
+    {
+      "filing_id": "10K-META-2025",
+      "company": "Meta Platforms Inc.",
+      "section": "Item 1A - AI Compute & Infrastructure",
+      "text": "Meta Platforms Inc. operates massive Llama training clusters powered by over 600,000 H100/B200 GPUs from NVIDIA Corporation alongside custom MTIA inference silicon fabricated by TSMC and networking switches from Arista Networks."
+    },
+    {
+      "filing_id": "10K-AMD-2025",
+      "company": "Advanced Micro Devices Inc.",
+      "section": "Item 1 - Instinct AI Accelerators",
+      "text": "AMD designs Instinct MI325X and MI350 AI accelerators and EPYC server CPUs fabricated by TSMC using CoWoS packaging and HBM3e memory from SK Hynix and Micron Technology, supplying Microsoft Azure, Meta Platforms, and Oracle Cloud."
+    },
+    {
+      "filing_id": "10K-AVGO-2025",
+      "company": "Broadcom Inc.",
+      "section": "Item 1 - Custom AI XPU & Ethernet Switching",
+      "text": "Broadcom Inc. co-designs custom AI XPUs for Alphabet Inc. and Meta Platforms and manufactures Tomahawk 5 Ethernet switches fabricated by TSMC, forming the high-speed fabric connecting hyperscale GPU clusters."
+    },
+    {
+      "filing_id": "10K-ORCL-2025",
+      "company": "Oracle Corporation",
+      "section": "Item 7 - OCI AI Superclusters",
+      "text": "Oracle Cloud Infrastructure (OCI) deploys bare-metal NVIDIA GPU superclusters interconnected with InfiniBand and supplies sovereign cloud compute capacity to xAI and Cohere."
+    },
+    {
+      "filing_id": "10K-ARM-2025",
+      "company": "Arm Holdings plc",
+      "section": "Item 1 - Neoverse & Grace CPU IP",
+      "text": "Arm Holdings plc licenses Neoverse CPU architecture to NVIDIA Corporation for Grace Hopper/Blackwell superchips, Amazon.com Inc. for AWS Graviton4, and Microsoft Corporation for Cobalt 100."
+    },
+    {
+      "filing_id": "10K-SNPS-2025",
+      "company": "Synopsys Inc.",
+      "section": "Item 1 - EDA & Silicon Design Automation",
+      "text": "Synopsys Inc. provides mission-critical EDA synthesis and verification software to NVIDIA Corporation, Apple Inc., AMD, Broadcom Inc., and TSMC for all sub-3nm chip tape-outs."
+    },
+    {
+      "filing_id": "10K-CEG-2025",
+      "company": "Constellation Energy Corp.",
+      "section": "Item 1 - Nuclear Baseload PPAs",
+      "text": "Constellation Energy Corp. operates the largest US carbon-free nuclear fleet, supplying 24/7 baseload electricity under long-term PPAs to Microsoft Corporation (Three Mile Island Unit 1 restart) and regional PJM data center corridors."
+    }
+  ],
+  "triples": [
+    {
+      "source": "ASML Holding N.V.",
+      "relation": "DEPENDS_ON_OPTICS",
+      "target": "Carl Zeiss SMT",
+      "filing": "10K-TSMC-2025"
+    },
+    {
+      "source": "TSMC",
+      "relation": "DEPENDS_ON_EUV",
+      "target": "ASML Holding N.V.",
+      "filing": "10K-TSMC-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-NVDA-2025"
+    },
+    {
+      "source": "Apple Inc.",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-AAPL-2025"
+    },
+    {
+      "source": "Tesla Inc.",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-TSLA-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "SUPPLIES_GPU",
+      "target": "Microsoft Azure",
+      "filing": "10K-NVDA-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "SUPPLIES_GPU",
+      "target": "Tesla Inc.",
+      "filing": "10K-TSLA-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "INVESTED_IN",
+      "target": "CoreWeave",
+      "filing": "10K-NVDA-2025"
+    },
+    {
+      "source": "Microsoft Corporation",
+      "relation": "OPERATES",
+      "target": "Microsoft Azure",
+      "filing": "10K-MSFT-2025"
+    },
+    {
+      "source": "Microsoft Corporation",
+      "relation": "INVESTED_IN",
+      "target": "OpenAI Global LLC",
+      "filing": "10K-MSFT-2025"
+    },
+    {
+      "source": "Microsoft Corporation",
+      "relation": "POWER_PPA_WITH",
+      "target": "Constellation Energy",
+      "filing": "10K-MSFT-2025"
+    },
+    {
+      "source": "Apple Inc.",
+      "relation": "PARTNERS_WITH",
+      "target": "OpenAI Global LLC",
+      "filing": "10K-AAPL-2025"
+    },
+    {
+      "source": "Apple Inc.",
+      "relation": "OWNS_SUBSIDIARY",
+      "target": "Beats Electronics",
+      "filing": "10K-AAPL-2025"
+    },
+    {
+      "source": "Tesla Inc.",
+      "relation": "SUPPLIES_MEGAPACK",
+      "target": "xAI",
+      "filing": "10K-TSLA-2025"
+    },
+    {
+      "source": "ASML Holding N.V.",
+      "relation": "SUPPLIES_EUV",
+      "target": "Intel Foundry",
+      "filing": "10K-ASML-2025"
+    },
+    {
+      "source": "ASML Holding N.V.",
+      "relation": "SUPPLIES_EUV",
+      "target": "Samsung Electronics",
+      "filing": "10K-ASML-2025"
+    },
+    {
+      "source": "Amazon.com Inc.",
+      "relation": "OPERATES",
+      "target": "AWS",
+      "filing": "10K-AMZN-2025"
+    },
+    {
+      "source": "AWS",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-AMZN-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "SUPPLIES_GPU",
+      "target": "AWS",
+      "filing": "10K-NVDA-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "SUPPLIES_GPU",
+      "target": "Meta Platforms Inc.",
+      "filing": "10K-META-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "SUPPLIES_GPU",
+      "target": "Oracle Corporation",
+      "filing": "10K-ORCL-2025"
+    },
+    {
+      "source": "Amazon.com Inc.",
+      "relation": "INVESTED_IN",
+      "target": "Anthropic PBC",
+      "filing": "10K-AMZN-2025"
+    },
+    {
+      "source": "Amazon.com Inc.",
+      "relation": "POWER_PPA_WITH",
+      "target": "Talen Energy",
+      "filing": "10K-AMZN-2025"
+    },
+    {
+      "source": "Alphabet Inc.",
+      "relation": "CO_DESIGNS_XPU",
+      "target": "Broadcom Inc.",
+      "filing": "10K-GOOGL-2025"
+    },
+    {
+      "source": "Alphabet Inc.",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-GOOGL-2025"
+    },
+    {
+      "source": "Alphabet Inc.",
+      "relation": "SUPPLIES_CLOUD",
+      "target": "Anthropic PBC",
+      "filing": "10K-GOOGL-2025"
+    },
+    {
+      "source": "Alphabet Inc.",
+      "relation": "POWER_PPA_WITH",
+      "target": "Kairos Power",
+      "filing": "10K-GOOGL-2025"
+    },
+    {
+      "source": "Meta Platforms Inc.",
+      "relation": "NETWORKING_FROM",
+      "target": "Arista Networks",
+      "filing": "10K-META-2025"
+    },
+    {
+      "source": "Meta Platforms Inc.",
+      "relation": "CO_DESIGNS_XPU",
+      "target": "Broadcom Inc.",
+      "filing": "10K-AVGO-2025"
+    },
+    {
+      "source": "Meta Platforms Inc.",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-META-2025"
+    },
+    {
+      "source": "AMD",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-AMD-2025"
+    },
+    {
+      "source": "AMD",
+      "relation": "HBM_FROM",
+      "target": "SK Hynix",
+      "filing": "10K-AMD-2025"
+    },
+    {
+      "source": "AMD",
+      "relation": "HBM_FROM",
+      "target": "Micron Technology",
+      "filing": "10K-AMD-2025"
+    },
+    {
+      "source": "AMD",
+      "relation": "SUPPLIES_GPU",
+      "target": "Microsoft Azure",
+      "filing": "10K-AMD-2025"
+    },
+    {
+      "source": "AMD",
+      "relation": "SUPPLIES_GPU",
+      "target": "Meta Platforms Inc.",
+      "filing": "10K-AMD-2025"
+    },
+    {
+      "source": "AMD",
+      "relation": "SUPPLIES_GPU",
+      "target": "Oracle Corporation",
+      "filing": "10K-AMD-2025"
+    },
+    {
+      "source": "Broadcom Inc.",
+      "relation": "FABRICATED_BY",
+      "target": "TSMC",
+      "filing": "10K-AVGO-2025"
+    },
+    {
+      "source": "Oracle Corporation",
+      "relation": "SUPPLIES_CLOUD",
+      "target": "xAI",
+      "filing": "10K-ORCL-2025"
+    },
+    {
+      "source": "Oracle Corporation",
+      "relation": "SUPPLIES_CLOUD",
+      "target": "Cohere",
+      "filing": "10K-ORCL-2025"
+    },
+    {
+      "source": "Arm Holdings plc",
+      "relation": "LICENSES_IP",
+      "target": "NVIDIA Corporation",
+      "filing": "10K-ARM-2025"
+    },
+    {
+      "source": "Arm Holdings plc",
+      "relation": "LICENSES_IP",
+      "target": "AWS",
+      "filing": "10K-ARM-2025"
+    },
+    {
+      "source": "Arm Holdings plc",
+      "relation": "LICENSES_IP",
+      "target": "Microsoft Corporation",
+      "filing": "10K-ARM-2025"
+    },
+    {
+      "source": "Synopsys Inc.",
+      "relation": "EDA_SOFTWARE_FOR",
+      "target": "NVIDIA Corporation",
+      "filing": "10K-SNPS-2025"
+    },
+    {
+      "source": "Synopsys Inc.",
+      "relation": "EDA_SOFTWARE_FOR",
+      "target": "Apple Inc.",
+      "filing": "10K-SNPS-2025"
+    },
+    {
+      "source": "Synopsys Inc.",
+      "relation": "EDA_SOFTWARE_FOR",
+      "target": "AMD",
+      "filing": "10K-SNPS-2025"
+    },
+    {
+      "source": "Synopsys Inc.",
+      "relation": "EDA_SOFTWARE_FOR",
+      "target": "Broadcom Inc.",
+      "filing": "10K-SNPS-2025"
+    },
+    {
+      "source": "Synopsys Inc.",
+      "relation": "EDA_SOFTWARE_FOR",
+      "target": "TSMC",
+      "filing": "10K-SNPS-2025"
+    },
+    {
+      "source": "SK Hynix",
+      "relation": "SUPPLIES_HBM",
+      "target": "NVIDIA Corporation",
+      "filing": "10K-NVDA-2025"
+    },
+    {
+      "source": "NVIDIA Corporation",
+      "relation": "USES_NETWORKING",
+      "target": "Arista Networks",
+      "filing": "10K-META-2025"
+    },
+    {
+      "source": "Apple Inc.",
+      "relation": "ACQUIRED",
+      "target": "DarwinAI",
+      "filing": "10K-AAPL-2025"
+    },
+    {
+      "source": "CoreWeave",
+      "relation": "FINANCED_BY_GPU",
+      "target": "NVIDIA Corporation",
+      "filing": "10K-NVDA-2025"
+    },
+    {
+      "source": "Intel Foundry",
+      "relation": "DEPENDS_ON_EUV",
+      "target": "ASML Holding N.V.",
+      "filing": "10K-ASML-2025"
+    },
+    {
+      "source": "Samsung Electronics",
+      "relation": "DEPENDS_ON_EUV",
+      "target": "ASML Holding N.V.",
+      "filing": "10K-ASML-2025"
+    },
+    {
+      "source": "Constellation Energy",
+      "relation": "POWER_SUPPLIER_TO",
+      "target": "Microsoft Azure",
+      "filing": "10K-CEG-2025"
+    },
+    {
+      "source": "Talen Energy",
+      "relation": "POWER_SUPPLIER_TO",
+      "target": "AWS",
+      "filing": "10K-AMZN-2025"
+    }
+  ],
+  "communities": [
+    {
+      "community_id": "COMM-SEMICONDUCTOR-CHOKEPOINT",
+      "title": "Global Semiconductor Lithography & Foundry Bottleneck",
+      "entities": [
+        "Carl Zeiss SMT",
+        "ASML Holding N.V.",
+        "TSMC",
+        "NVIDIA Corporation",
+        "Apple Inc.",
+        "Tesla Inc."
+      ],
+      "summary": "All leading AI accelerators and consumer silicon (NVIDIA Blackwell, Apple Silicon, Tesla Dojo) converge on a single foundry chokepoint: TSMC, which in turn depends solely on Dutch ASML EUV lithography and German Carl Zeiss SMT optics. A disruption at Zeiss or ASML cascades across the entire US hyperscale AI ecosystem."
+    },
+    {
+      "community_id": "COMM-HYPERSCALE-AI-ALLIANCE",
+      "title": "Cloud Hyperscaler, Foundation Model & Energy Interlocks",
+      "entities": [
+        "Microsoft Corporation",
+        "Microsoft Azure",
+        "OpenAI Global LLC",
+        "CoreWeave",
+        "Constellation Energy",
+        "Apple Inc."
+      ],
+      "summary": "Microsoft Azure acts as the primary compute backbone for OpenAI Global LLC while sourcing nuclear power via Constellation Energy and GPUs from NVIDIA. Apple integrates OpenAI models into Apple Intelligence, creating indirect multi-company reliance on NVIDIA/TSMC hardware capacity."
+    },
+    {
+      "community_id": "COMM-EDA-AND-IP-UPSTREAM",
+      "title": "Upstream EDA Tooling, CPU IP & HBM Memory Stack",
+      "entities": [
+        "Synopsys Inc.",
+        "Arm Holdings plc",
+        "SK Hynix",
+        "Micron Technology",
+        "NVIDIA Corporation",
+        "AMD"
+      ],
+      "summary": "Beyond foundry lithography, all leading AI accelerators rely on Synopsys EDA tools for sub-3nm tape-outs, Arm Neoverse CPU IP for host/superchip integration, and SK Hynix/Micron HBM3e stacks."
+    },
+    {
+      "community_id": "COMM-CUSTOM-XPU-AND-NETWORKING",
+      "title": "Custom Hyperscaler Silicon (TPU/Trainium/MTIA) & Ethernet Fabric",
+      "entities": [
+        "Broadcom Inc.",
+        "Alphabet Inc.",
+        "Meta Platforms Inc.",
+        "AWS",
+        "Arista Networks"
+      ],
+      "summary": "Hyperscalers hedge NVIDIA dependency through Broadcom-assisted custom XPUs (Google TPU, Meta MTIA) and AWS Trainium, all fabricated at TSMC and linked via Broadcom Tomahawk and Arista Ethernet fabrics."
+    },
+    {
+      "community_id": "COMM-NUCLEAR-BASELOAD-GRID",
+      "title": "Hyperscale Nuclear Baseload & Grid Energy Infrastructure",
+      "entities": [
+        "Constellation Energy",
+        "Talen Energy",
+        "Kairos Power",
+        "Microsoft Corporation",
+        "Amazon.com Inc.",
+        "Alphabet Inc."
+      ],
+      "summary": "AI data center power demand has driven Microsoft, Amazon, and Google into 20-year nuclear PPAs with Constellation Energy, Talen Energy, and Kairos Power to secure 24/7 carbon-free baseload."
+    }
+  ]
+}
